@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="248" viewBox="0 0 1100 248">
+<title>Ankit Kishor | Backend engineering, cloud and DevOps</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091525"/><stop offset="1" stop-color="#112d45"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#87d4ef" opacity=".24"/></pattern>
+</defs>
+<rect width="1100" height="248" rx="20" fill="url(#bg)"/>
+<rect x="600" width="480" height="248" fill="url(#dots)"/>
+<text x="49" y="58" font-family="monospace" font-size="20" fill="#66ebce" letter-spacing="3">@ANKITTCSE</text>
+<g font-family="Arial, sans-serif">
+<text x="44" y="141" font-size="82" font-weight="700" fill="#f3f8ff" letter-spacing="-3">Ankit Kishor</text>
+<text x="49" y="197" font-size="28" fill="#b6cfe5">Backend Engineering  ·  Cloud  ·  DevOps</text>
+</g>
+<g fill="none" stroke-width="5" stroke-linecap="round">
+<path stroke="#699aff" d="M660 124H1050"/>
+<path stroke="#60ebcf" d="M700 124C750 124 737 52 793 52H896C951 52 939 124 988 124"/>
+<path stroke="#b39afa" d="M796 124C838 124 828 196 885 196H1020"/>
+<g fill="#11253b" stroke="#699aff"><circle cx="700" cy="124" r="10"/><circle cx="796" cy="124" r="10"/><circle cx="988" cy="124" r="10"/></g>
+<g fill="#11253b" stroke="#60ebcf"><circle cx="793" cy="52" r="10"/><circle cx="896" cy="52" r="10"/></g>
+<circle cx="896" cy="196" r="10" stroke="#b39afa" fill="#11253b"/>
+<circle cx="1020" cy="196" r="10" fill="#b39afa"/>
+</g></svg>
